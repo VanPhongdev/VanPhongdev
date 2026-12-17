@@ -18,6 +18,6 @@ I like turning those questions into simple rules that make software easier to us
 
 ## GitHub stats
 
-<a href="https://github.com/VanPhongdev?tab=repositories"><img src="./stats.svg" width="100%" alt="December 2026 · 11 public repositories by primary language. JavaScript 4, TypeScript 3, Unclassified 2, HTML 1, Python 1." /></a>
+<a href="https://github.com/VanPhongdev?tab=repositories"><img src="./stats.svg" width="100%" alt="December 2026 · 11 public repositories by primary language. JavaScript 4, TypeScript 3, Python 2, HTML 1, Unclassified 1." /></a>
 
 ---

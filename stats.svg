@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="148" viewBox="0 0 760 148">
-<title>December 2026 · 11 public repositories by primary language. JavaScript 4, TypeScript 3, Unclassified 2, HTML 1, Python 1.</title>
+<title>December 2026 · 11 public repositories by primary language. JavaScript 4, TypeScript 3, Python 2, HTML 1, Unclassified 1.</title>
 <rect width="760" height="148" rx="15" fill="#0d2929"/>
 <g font-family="DejaVu Sans,sans-serif" fill="#eafff7" font-size="16">
 <text x="25" y="36" font-weight="bold">11 public repositories</text>
@@ -12,11 +12,11 @@
 <text x="282" y="94">TypeScript  3</text>
 <path stroke="#85efd1" stroke-width="8" d="M474.64 57h126.18"/>
 <circle cx="507" cy="89" r="5" fill="#85efd1"/>
-<text x="520" y="94">Unclassified  2</text>
+<text x="520" y="94">Python  2</text>
 <path stroke="#fe997b" stroke-width="8" d="M604.82 57h63.09"/>
 <circle cx="31" cy="119" r="5" fill="#fe997b"/>
 <text x="44" y="124">HTML  1</text>
 <path stroke="#95acac" stroke-width="8" d="M671.91 57h63.09"/>
 <circle cx="269" cy="119" r="5" fill="#95acac"/>
-<text x="282" y="124">Python  1</text>
+<text x="282" y="124">Unclassified  1</text>
 </g></svg>
