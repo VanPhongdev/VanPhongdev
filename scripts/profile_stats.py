@@ -1,7 +1,6 @@
 """Generate the GitHub profile card using only public repositories."""
 import json
 import os
-import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from html import escape
@@ -70,13 +69,5 @@ def render(counts, date):
 if __name__ == "__main__":
     now = datetime.now(timezone(timedelta(hours=7)))
     svg, alt = render(count_languages(), now)
-    readme = ROOT / "README.md"
-    content, changed = re.subn(
-        r'(<img src="\./stats\.svg"[^>]*?alt=")[^"]*"',
-        lambda m: m[1] + alt + '"', readme.read_text(encoding="utf-8")
-    )
-    if changed != 1:
-        raise ValueError("Expected exactly one stats image in README.md")
     (ROOT / "stats.svg").write_bytes(svg.encode())
-    readme.write_bytes(content.rstrip().encode() + b"\n")
     print(alt)
