@@ -16,18 +16,8 @@ I like turning those questions into simple rules that make software easier to us
 
 <img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,express,nestjs,fastapi,postgres,mysql,mongodb,redis,prisma,react,nextjs,tailwind,docker,git&amp;perline=9&amp;theme=dark" width="498" alt="TypeScript, JavaScript, Python, Node.js, Express, NestJS, FastAPI, PostgreSQL, MySQL, MongoDB, Redis, Prisma, React, Next.js, Tailwind CSS, Docker and Git" />
 
-## Featured projects
-
-| Project | What I built |
-| --- | --- |
-| [**AI Text Similarity**](https://github.com/VanPhongdev/datn-ai-text-similarity) | Combined TF-IDF and multilingual E5 to trace rewritten Vietnamese passages to their sources. **90.48% F1** on 72 queries against 764 sources. |
-| [**MovieX**](https://github.com/VanPhongdev/moviex) | Built background workers to convert MP4 uploads into HLS streams with FFmpeg and retry interrupted jobs. |
-| [**TramSpace**](https://github.com/VanPhongdev/tramspace) | Modeled friendships, posts and comments in PostgreSQL and managed sessions with Redis. |
-| [**News Website**](https://github.com/VanPhongdev/news-website) | Built an editorial API that enforces review permissions and prevents duplicate takedown requests. |
-
 ## GitHub stats
 
-<a href="https://github.com/VanPhongdev?tab=repositories"><img src="./stats.svg" width="100%" alt="December 2026 · 11 public repositories by primary language. JavaScript 4, TypeScript 3, Python 1, HTML 1, unclassified 2." /></a>
+<a href="https://github.com/VanPhongdev?tab=repositories"><img src="./stats.svg" width="100%" alt="December 2026 · 11 public repositories by primary language. JavaScript 4, TypeScript 3, Unclassified 2, HTML 1, Python 1." /></a>
 
 ---
-

@@ -1,0 +1,35 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: '17 23 * * *' # 06:17 in Vietnam
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-stats.yml'
+      - 'scripts/profile_stats.py'
+
+permissions:
+  contents: write
+
+concurrency: profile-stats
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Count public repositories by primary language
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/profile_stats.py
+      - name: Publish changed statistics
+        run: |
+          git add -- README.md stats.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: refresh public repository statistics"
+          git push origin HEAD:main
