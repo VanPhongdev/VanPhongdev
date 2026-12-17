@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Nguyễn Văn Phong — Web applications, APIs and data. Da Nang, Vietnam." />
+<img src="./banner.svg" width="100%" alt="Nguyễn Văn Phong — Backend services, APIs and data. Da Nang, Vietnam." />
 
 <p align="center">
   <a href="https://vanphongdev.github.io/my-portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-17604e?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
@@ -8,7 +8,7 @@
 
 ## About me
 
-Hi, I’m Phong. I’m from Da Nang, Vietnam, and I’m drawn to the backend side of web development. My favorite part of building a feature is figuring out what should happen when things go wrong. What if someone clicks twice, a connection drops, or two requests arrive at the same time?
+Hi, I’m Phong. I’m from Da Nang, Vietnam, and I’m drawn to the backend side of building applications. My favorite part of building a feature is figuring out what should happen when things go wrong. What if someone clicks twice, a connection drops, or two requests arrive at the same time?
 
 I like turning those questions into simple rules that make software easier to use and easier to maintain.
 

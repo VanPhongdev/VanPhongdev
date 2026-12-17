@@ -12,7 +12,7 @@
 <g font-family="Verdana,DejaVu Sans,sans-serif">
 <text x="54" y="70" fill="#95f1ca" font-size="19" letter-spacing="4">VANPHONGDEV  /  DA NANG, VN</text>
 <text x="50" y="154" font-size="67" fill="#f4fff9" font-weight="bold" letter-spacing="-3">Nguyễn Văn Phong</text>
-<g transform="translate(55,184)" font-family="DejaVu Sans Mono,monospace" font-size="25"><text y="32" fill="#93f3cc">&gt;</text><g id="line" clip-path="url(#typing)" transform="translate(30 0)"><text y="32" fill="#d3f6eb">Web applications, APIs and data.</text></g><path id="cursor" d="M519 8v29" stroke="#83efbc" stroke-width="3"><animate attributeName="opacity" values="0;0;1;1" dur="2.6s" fill="freeze"/></path></g></g>
+<g transform="translate(55,184)" font-family="DejaVu Sans Mono,monospace" font-size="25"><text y="32" fill="#93f3cc">&gt;</text><g id="line" clip-path="url(#typing)" transform="translate(30 0)"><text y="32" fill="#d3f6eb">Backend services, APIs and data.</text></g><path id="cursor" d="M519 8v29" stroke="#83efbc" stroke-width="3"><animate attributeName="opacity" values="0;0;1;1" dur="2.6s" fill="freeze"/></path></g></g>
 <g transform="translate(865 99)">
 <path d="M-252 101 -97 30M-168 -122 250 71M-236 162 230 -55" stroke="#64dca6" opacity=".36" fill="none"/>
 <use href="#layer" y="93" opacity=".55"/><use href="#layer" y="47" opacity=".85"/><use href="#layer"/>
