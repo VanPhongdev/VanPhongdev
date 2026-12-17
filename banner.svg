@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#081c20"/><stop offset="1" stop-color="#10463b"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2=".5"><stop stop-color="#1f7563"/><stop offset="1" stop-color="#113431"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#79eec4" opacity=".23"/></pattern>
+ <path id="layer" d="M-135 0 0-63 135 0 0 63Z" fill="url(#glass)" stroke="#8bfcd2" stroke-width="2" stroke-linejoin="round"/>
+ <clipPath id="typing"><rect width="585" height="50"><animate attributeName="width" values="0;15.25;30.5;45.75;61;76.25;91.5;106.75;122;137.25;152.5;167.75;183;198.25;213.5;228.75;244;259.25;274.5;289.75;305;320.25;335.5;350.75;366;381.25;396.5;411.75;427;442.25;457.5;472.75;488" dur="2.2s" calcMode="discrete"/></rect></clipPath>
+ <style>@media(prefers-reduced-motion:reduce){#line{clip-path:none}#cursor{display:none}}</style>
+</defs>
+<rect width="1080" height="286" rx="22" fill="url(#bg)"/>
+<rect x="604" width="476" height="286" rx="22" fill="url(#grid)"/>
+<g font-family="Verdana,DejaVu Sans,sans-serif">
+<text x="54" y="70" fill="#95f1ca" font-size="19" letter-spacing="4">VANPHONGDEV  /  DA NANG, VN</text>
+<text x="50" y="154" font-size="67" fill="#f4fff9" font-weight="bold" letter-spacing="-3">Nguyễn Văn Phong</text>
+<g transform="translate(55,184)" font-family="DejaVu Sans Mono,monospace" font-size="25"><text y="32" fill="#93f3cc">&gt;</text><g id="line" clip-path="url(#typing)" transform="translate(30 0)"><text y="32" fill="#d3f6eb">Web applications, APIs and data.</text></g><path id="cursor" d="M519 8v29" stroke="#83efbc" stroke-width="3"><animate attributeName="opacity" values="0;0;1;1" dur="2.6s" fill="freeze"/></path></g></g>
+<g transform="translate(865 99)">
+<path d="M-252 101 -97 30M-168 -122 250 71M-236 162 230 -55" stroke="#64dca6" opacity=".36" fill="none"/>
+<use href="#layer" y="93" opacity=".55"/><use href="#layer" y="47" opacity=".85"/><use href="#layer"/>
+<path d="M-135 0v93M135 0v93M0 63v93" stroke="#92f2cf" stroke-dasharray="4 6" opacity=".62"/>
+<g fill="#b0ffdb"><circle cx="-135" r="5"/><circle cx="135" r="5"/><circle cy="63" r="5"/><circle cy="110" r="4"/><circle cy="156" r="4"/></g>
+<g transform="translate(-40 -34) scale(2.5 2.1)"><path fill="#9debc6" fill-rule="evenodd" d="M14 25 17 7h6a6 6 0 0 1 0 12h-4l-1 6zm5.6-10H23a2 2 0 0 0 0-4h-2.7z"/><path fill="#fff" d="M3 7h4.6l2.9 11L16 7h4.5l-9.3 18H8z"/></g></g></svg>
