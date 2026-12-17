@@ -46,9 +46,9 @@ def render(counts, date):
         f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}">',
         f'<title>{alt}</title>',
         f'<rect width="760" height="{height}" rx="15" fill="#0d2929"/>',
-        '<g font-family="DejaVu Sans,sans-serif" fill="#eafff7" font-size="16">',
+        '<g font-family="DejaVu Sans,sans-serif" fill="#eafff7" font-size="14">',
         f'<text x="25" y="36" font-weight="bold">{title}</text>',
-        f'<text x="731" text-anchor="end" y="36" fill="#a3cebf" font-size="14">Primary language · {date:%b %Y}</text>',
+        f'<text x="731" text-anchor="end" y="36" fill="#a3cebf" font-size="12">Primary language · {date:%b %Y}</text>',
     ]
     start = 25
     usable = 710 - 4 * (len(items) - 1)
